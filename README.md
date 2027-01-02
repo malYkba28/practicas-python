@@ -13,6 +13,7 @@ Cada nivel está en su propia carpeta y cada ejercicio en un archivo `ejNIVEL_NU
 | 6 | `Nivel6_Combinados` | Ejercicios combinados y `match` / `case` |
 | 7 | `Nivel7_Funciones` | Funciones: parámetros, `return`, valores por defecto, funciones que usan otras |
 | 8 | `Nivel8_Listas` | Listas: recorrer, filtrar, rebanadas, listas paralelas y funciones con listas |
+| 9 | `Nivel9_POO` | Programación orientada a objetos: clases, atributos y métodos |
 
 Los archivos `_v2` son versiones mejoradas de un mismo ejercicio.
 
